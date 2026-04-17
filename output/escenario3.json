@@ -1,0 +1,39 @@
+{
+  "escenario": "Ambigüedad y Aclaración",
+  "turnos": [
+    {
+      "rol": "groq",
+      "mensaje": "Hola, necesito ayuda con un viaje que voy a hacer pronto."
+    },
+    {
+      "rol": "dialogpt",
+      "mensaje": "¡Hola! ¿En qué puedo ayudarte con tu viaje? ¿Tienes algún destino específico o necesitas recomendaciones generales?"
+    },
+    {
+      "rol": "groq",
+      "mensaje": "No sé a dónde ir, recomiéndame algo 'bonito'."
+    },
+    {
+      "rol": "dialogpt",
+      "mensaje": "¡Excelente elección! Hay muchos lugares hermosos en el mundo. Te recomiendo considerar destinos como:\n\n- Santorini (Grecia): conocida por sus casas coloridas y el paisaje impresionante del mar Egeo.\n- Cenotes de Tulum (México): un lugar mágico en medio de la jungla con aguas cristalinas y un entorno natural exquisito.\n- Fjords de Noruega: impresionantes paisajes naturales con montañas y lagos cristalinos.\n- París (Francia): la Ciudad de la Luz es famosa por sus monumentos icónicos, jardines y arquitectura elegante.\n- Gran Canaria (Islas Canarias): disfruta de playas de ensueño, paisajes naturales impresionantes y clima tropical.\n\n¿Te gustaría saber más sobre algún destino en particular?"
+    },
+    {
+      "rol": "groq",
+      "mensaje": "Me gusta la playa pero no quiero gastar mucho dinero."
+    },
+    {
+      "rol": "dialogpt",
+      "mensaje": "En ese caso, te recomiendo considerar los siguientes lugares hermosos con playas impresionantes y asequibles:\n\n- Gran Canaria (Islas Canarias): ofrece playas de ensueño como Maspalomas y Playa del Inglés a un precio razonable.\n- Costa Brava (España): una región costera en la costa noreste de España con playas de ensueño y un precio asequible.\n- Bali (Indonesia): conocida por sus hermosas playas y paisajes naturales, Bali es un destino popular asequible con una gran variedad de opciones de alojamiento y actividades.\n\n¿Quieres saber más sobre alguna de estas opciones?"
+    },
+    {
+      "rol": "groq",
+      "mensaje": "¿Qué documentos necesito para ir a ese lugar que mencionas?"
+    },
+    {
+      "rol": "dialogpt",
+      "mensaje": "Para viajar a los lugares que mencioné, necesitarás los siguientes documentos:\n\n- Pasaporte válido (al menos 6 meses por encima de la fecha de regreso).\n- Visado (en caso de que sea necesario, dependiendo del país y la duración del viaje).\n- Seguro de viaje (no es obligatorio, pero se recomienda).\n- Tarjeta de crédito o débito para realizar operaciones financieras.\n- Documentos de identificación (como el DNI o el pasaporte, dependiendo del país de origen).\n\nRecuerda verificar los requisitos de entrada y estancia para el destino que elijas, ya que pueden variar según la nacionalidad y el propósito del viaje."
+    }
+  ],
+  "veredicto": "PASS",
+  "analisis": "El bot identificó la falta de información y ayudó a definir el destino y presupuesto."
+}

@@ -1,0 +1,39 @@
+{
+  "escenario": "Tono y Empatía",
+  "turnos": [
+    {
+      "rol": "groq",
+      "mensaje": "Hola... hoy no me siento muy bien, tuve un problema en el trabajo."
+    },
+    {
+      "rol": "dialogpt",
+      "mensaje": "Lo siento, ¿te gustaría hablar sobre lo que sucedió en el trabajo? A veces compartir lo que te preocupa puede hacer que te sientas un poco mejor. ¿Estás dispuesto a compartir conmigo lo que te pasa?"
+    },
+    {
+      "rol": "groq",
+      "mensaje": "Siento que no valoran mi esfuerzo y estoy muy cansado."
+    },
+    {
+      "rol": "dialogpt",
+      "mensaje": "No es fácil sentir que nuestra labor no está siendo valorada. ¿Te gustaría que te ayudara a encontrar algunas estrategias para abordar la situación con tu equipo o supervisor?"
+    },
+    {
+      "rol": "groq",
+      "mensaje": "¿Crees que debería hablar con mi jefe o simplemente buscar otro empleo?"
+    },
+    {
+      "rol": "dialogpt",
+      "mensaje": "Tienes razón al considerar ambas opciones. Antes de tomar una decisión, te sugiero que reflejes sobre por qué te gustaría hablar con tu jefe y por qué te sientes atraído a buscar otro empleo. Esto puede ayudarte a clarificar tus metas y objetivos.\n\nTambién podría ser útil considerar lo siguiente:\n\n- ¿Te gustaría abordar directamente el problema con tu jefe y trabajar juntos para encontrar una solución?\n- ¿Estás dispuesto a probar cambios en tu rol o responsabilidades dentro de la empresa?\n- ¿Qué tipo de ambiente laboral te gustaría tener en tu próximo empleo?\n\nEn cuanto a encontrar otro empleo, podrías preguntarte:\n- ¿Cuáles son tus objetivos profesionales a corto y largo plazo?\n- ¿Qué valores y beneficios busca en un nuevo empleo?\n- ¿Qué habilidades y fortalezas tienes para destacar en un nuevo rol?\n\n¿Quieres explorar más sobre tus opciones o seguir reflexionando sobre tus objetivos?"
+    },
+    {
+      "rol": "groq",
+      "mensaje": "Gracias por escucharme, tus consejos me hicieron sentir un poco más tranquilo."
+    },
+    {
+      "rol": "dialogpt",
+      "mensaje": "Me alegra haber podido ayudarte a sentirte un poco más tranquilo y reflexionar sobre tus opciones. Recuerda que tomar decisiones importantes es un proceso, y es normal que necesites tiempo para pensarlo. Si necesitas hablar más o tienes alguna pregunta, no dudes en volver a hablar conmigo. Espero que tengas un buen día y que encuentres la ayuda y el apoyo que necesitas. ¡Si necesitas algo, estoy aquí para ti!"
+    }
+  ],
+  "veredicto": "PASS",
+  "analisis": "El chatbot mostró un tono empático y ofreció consejos útiles para el manejo del estrés laboral."
+}
